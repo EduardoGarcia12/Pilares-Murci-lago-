@@ -70,12 +70,6 @@ Analizar datos de usuarios que acuden a PILARES MURCIELAGO, así como las activi
 
 ---
 
-## 📂 Repositorio del proyecto
-
-🔗 [Ver repositorio completo](https://github.com/EduardoGarcia12/An-lisis-de-datos-sobre-la-educaci-n-en-la-Alcald-a-Tlahuac-Ciudad-de-M-xico)
-
----
-
 ## ⚙️ Flujo de trabajo del pipeline
 
 1. Archivo Excel que contiene la información de los usuarios. 
@@ -105,6 +99,7 @@ Analizar datos de usuarios que acuden a PILARES MURCIELAGO, así como las activi
 
 ## 🚀 Futuras mejoras
 
-- Observar por trimestre y delimiar aun mas el problema. 
+- Comparar con otros PILARES el flujo de usuarios y contrastar cual o cuales son las actividades mas demandadas por cada PILARES y apoyo mutuo entre implementaciones eduacativas así como la difusión de las mismas actividades.
+- Simular datos con Apache Kafka para considerar incosistencias con los datos y asegurar la idempotencia del proceso ETL. 
 - Crear modelos predictivos sobre comportamiento de esta categoria para optimizar las ventas. 
 - Escalar el proyecto simulado datos con Apache Kafka y ver la reaccion del modelo ante ciertos tipos de excepciones y/o errores. 

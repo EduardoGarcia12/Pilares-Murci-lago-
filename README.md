@@ -60,20 +60,16 @@ Analizar datos de usuarios que acuden a PILARES MURCIELAGO, así como las activi
 ### Dashboard en Power BI
 
 <p align="center">
-  <img src="actividadcomun.jpg" width="900"/>
-</a>
+  <img src="dashboard/actividadcomun.jpg" width="900"/>
 </p>
 
 <p align="center">
-  <img src="foliosprofe.jpg" width="900"/>
-</a>
+  <img src="dashboard/foliosprofe.jpg" width="900"/>
 </p>
 
 <p align="center">
-  <img src="usuariosconstantes.jpg" width="900"/>
-</a>
+  <img src="dashboard/usuariosconstantes.jpg" width="900"/>
 </p>
-
 
 ---
 

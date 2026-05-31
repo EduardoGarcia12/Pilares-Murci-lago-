@@ -1,9 +1,6 @@
 # Proyecto BI sobre afluencia de usuarios y talleres en PILARES | Analisis de datos
 Análisis de datos BI con enfoque la educación. 
 
-
-# Analisis de datos 
-
 ## 📌 Objetivo del proyecto
 
 Analizar datos de usuarios que acuden a PILARES MURCIELAGO, así como las actividades mas demandantes para poder tomar decisiones en función de ello, como implementar metodos de estudio, capacitaciones y difusión de las mismas actividades que se imparten en dicho pilares en particular. 
